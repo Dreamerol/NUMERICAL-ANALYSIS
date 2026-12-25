@@ -23,7 +23,6 @@
 
 
 
-
 <p align="center">
   <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/"
      title="Visit my AI Portfolio - Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer • Software Engineer">
@@ -36,10 +35,6 @@
 
 
 
-
-<br>
-
-<br>
 
 <br>
 
@@ -63,29 +58,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 </a>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-<br>
-
-
-
-
-
-
-
-
-
 
 
 
@@ -203,12 +175,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
-
-<br>
 
 <br>
 
